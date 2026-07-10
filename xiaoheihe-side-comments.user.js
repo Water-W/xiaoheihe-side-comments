@@ -2,7 +2,7 @@
 // @name         Xiaoheihe BBS Side Comments
 // @name:zh-CN   小黑盒帖子右侧评论区
 // @namespace    https://www.xiaoheihe.cn/
-// @version      1.0.4
+// @version      1.0.5
 // @description  Put Xiaoheihe BBS comments in the native right sidebar so the article and comments can be read together.
 // @description:zh-CN 将小黑盒帖子评论区放入原生右侧栏，正文与评论可同时阅读。
 // @author       Codex
@@ -220,6 +220,8 @@ html.${ACTIVE_CLASS} {
   html.${ACTIVE_CLASS} #${PANEL_ID} .link-comment__list {
     position: relative !important;
     z-index: 1 !important;
+    padding-left: 16px !important;
+    box-sizing: border-box !important;
   }
 
   html.${ACTIVE_CLASS} #${PANEL_ID} > .link-reply.link-comment__reply {
